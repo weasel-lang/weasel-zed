@@ -1,0 +1,15 @@
+id = "weasel"
+name = "Weasel"
+description = "Weasel support."
+version = "0.1.0"
+schema_version = 1
+authors = ["greger.olsson@veriscan.se"]
+repository = "https://github.com/weasel-lang/zed-extension-weasel"
+
+[language_servers.weasel]
+name = "weasel-lsp"
+language = "Weasel"
+
+[grammars.weasel]
+repository = "https://github.com/weasel-lang/tree-sitter-weasel"
+commit = "152e0afcb196ecc8794d6b5bb79ca077d08f4155"

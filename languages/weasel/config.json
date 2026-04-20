@@ -1,0 +1,8 @@
+{
+  "name": "Weasel",
+  "grammar": "weasel",
+  "path_suffixes": ["weasel", "ccx"],
+  "line_comments": ["// "],
+  "block_comment": ["/* ", " */"],
+  "tab_size": 4
+}
